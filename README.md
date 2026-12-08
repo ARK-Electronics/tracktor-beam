@@ -83,7 +83,7 @@ Once the nodes are running the Precision Land mode is going to show up in QGC
 ## ARK Electronics
 Checkout our [online store](https://arkelectron.com/)
 Follow us on [LinkedIn](https://www.linkedin.com/company/ark-electronics-llc/)
-Follow us on [X](https://x.com/ark_electr0nics)
+Follow us on [X](https://x.com/ARKElectronics)
 
 
 ## Questions
